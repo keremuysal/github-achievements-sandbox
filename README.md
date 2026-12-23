@@ -11,3 +11,4 @@ Temporary sandbox repository for GitHub Achievements.
 - Badge note 7: Pull Shark & Pair Extraordinaire PR
 - Badge note 8: Pull Shark & Pair Extraordinaire PR
 - Badge note 9: Pull Shark & Pair Extraordinaire PR
+- Badge note 10: Pull Shark & Pair Extraordinaire PR
