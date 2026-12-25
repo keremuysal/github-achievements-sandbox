@@ -22,3 +22,4 @@ Temporary sandbox repository for GitHub Achievements.
 - Pair x2 note 2: co-authored by keremuysal
 - Pair x2 note 3: co-authored by keremuysal
 - Pair x2 note 4: co-authored by keremuysal
+- Pair x2 note 5: co-authored by keremuysal
